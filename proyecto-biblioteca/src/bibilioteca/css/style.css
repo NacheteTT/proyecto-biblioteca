@@ -1,0 +1,106 @@
+/* ---------- Base ---------- */
+body {
+ font-family: Arial, sans-serif;
+ background-color: #f2f2f2;
+ margin: 0;
+ padding: 30px;
+}
+h1 {
+ text-align: center;
+ color: #333;
+}
+/* ---------- Contenedor ---------- */
+.contenedor {
+ max-width: 850px;
+ margin: 30px auto;
+ background-color: #fff;
+ padding: 25px;
+ border: 1px solid #ddd;
+ border-radius: 6px;
+}
+.contenedor--estrecho {
+ max-width: 450px; /* formularios */
+}
+/* ---------- Botones y enlaces ---------- */
+.btn {
+ display: inline-block;
+ padding: 8px 12px;
+ background-color: #237a42;
+ color: #fff;
+ text-decoration: none;
+ border: none;
+ border-radius: 4px;
+ cursor: pointer;
+ font-size: 14px;
+}
+.btn:hover {
+ background-color: #195c31;
+}
+.btn--peligro {
+ background-color: #c0392b;
+}
+.btn--peligro:hover {
+ background-color: #922b21;
+}
+.btn--ancho {
+ width: 100%;
+ margin-top: 22px;
+ padding: 11px;
+ font-size: 15px;
+}
+.enlace-volver {
+ display: block;
+ margin-bottom: 20px;
+ color: #237a42;
+ text-decoration: none;
+}
+.enlace-volver:hover {
+ text-decoration: underline;
+}
+/* ---------- Tablas ---------- */
+table {
+ width: 100%;
+ border-collapse: collapse;
+ margin: 15px 0;
+}
+th, td {
+ border: 1px solid #ccc;
+ padding: 12px;
+ text-align: left;
+}
+th {
+ background-color: #eee;
+ color: #333;
+}
+tr:hover {
+ background-color: #f8f8f8;
+}
+/* ---------- Formularios ---------- */
+label {
+ display: block;
+ margin-top: 12px;
+ margin-bottom: 5px;
+ color: #333;
+}
+input {
+ width: 100%;
+ padding: 9px;
+ border: 1px solid #ccc;
+ border-radius: 4px;
+ box-sizing: border-box;
+}
+input:focus {
+ outline: none;
+ border-color: #237a42;
+}
+/* ---------- Mensajes ---------- */
+.mensaje {
+ text-align: center;
+ font-size: 18px;
+}
+.mensaje--ok {
+ color: #237a42;
+}
+.mensaje--error {
+ color: #c0392b;
+}
